@@ -53,7 +53,7 @@
     });
     if(!items.length)throw 0;
     box.innerHTML=items.slice(0,3).map(function(it){
-      return '<a class="card" href="'+esc(it.link)+'"><div class="ph" style="background-image:url(\''+esc(it.src)+'\')"></div><div class="bd"><h3>'+esc(it.title)+'</h3><p>'+esc(it.ex)+'</p><span class="rd">Les saken →</span></div></a>';
+      return '<a class="card" href="'+esc(it.link)+'"><div class="ph-w"><div class="ph" style="background-image:url(\''+esc(it.src)+'\')"></div></div><div class="bd"><h3>'+esc(it.title)+'</h3><p>'+esc(it.ex)+'</p><span class="rd">Les saken →</span></div></a>';
     }).join('');
   }).catch(function(){
     box.innerHTML='<p>Nyhetene kunne ikke hentes akkurat nå. <a href="https://www.ifskarp.no/next/blog">Se alle nyheter her</a>.</p>';
@@ -70,4 +70,13 @@
     requestAnimationFrame(f);
   });},{threshold:.6});
   els.forEach(function(el){io.observe(el);});
+})();
+
+/* fremdriftslinje + filmknapp */
+(function(){
+  var pr=document.querySelector('.prog');
+  function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;pr.style.transform='scaleX('+(m>0?h.scrollTop/m:0)+')';}
+  window.addEventListener('scroll',u,{passive:true});u();
+  var v=document.querySelector('.hero-v'),b=document.querySelector('.vbtn');
+  if(v&&b)b.addEventListener('click',function(){if(v.paused){v.play();b.classList.remove('p');b.setAttribute('aria-label','Pause film');}else{v.pause();b.classList.add('p');b.setAttribute('aria-label','Spill film');}});
 })();

@@ -11,10 +11,11 @@
 <link rel="icon" href="media/logo-ikon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
+<div class="prog" aria-hidden="true"></div>
 <header class="top" id="top">
   <a class="brand" href="./" aria-label="IF Skarp, til forsiden">
     <img src="media/logo.png" alt="">
@@ -56,9 +57,11 @@
 
 <section class="hero">
   <video class="hero-v" src="media/hero.mp4?v=2" poster="media/hero.jpg?v=2" autoplay muted loop playsinline aria-hidden="true"></video>
+  <button class="vbtn" type="button" aria-label="Pause film"><i></i></button>
+  <div class="hero-meta" aria-hidden="true"><span>69.65° N</span><span>18.96° Ø</span><span>Skarpmarka</span></div>
   <div class="hero-in">
     <p class="kicker">Idrettsforeningen Skarp · Tromsøya</p>
-    <h1>Tromsøs eldste<br><em>fotballklubb.</em></h1>
+    <h1><span class="ln"><span>Tromsøs eldste</span></span><span class="ln"><em>fotballklubb.</em></span></h1>
     <p class="lede">Fotball for barn, ungdom og voksne på Skarpmarka og i Skarphallen. Stiftet 30.06.1919.</p>
     <div class="hero-btns">
       <a class="btn gold" href="https://www.ifskarp.no/next/p/10566/lyst-a-spille-i-skarp">Lyst å spille i Skarp?</a>
@@ -76,6 +79,23 @@
       <a class="tile" href="https://www.ifskarp.no/next/p/97474/bookingkalender"><i>04</i><b>Lei klubbhuset</b><span>Bookingkalender</span></a>
       <a class="tile" href="https://www.ifskarp.no/next/p/10688/hermes-fotballskole-"><i>05</i><b>Fotballskole</b><span>Hermes fotballskole</span></a>
       <a class="tile" href="https://www.ifskarp.no/next/p/26335/stott-klubben"><i>06</i><b>Støtt klubben</b><span>Bli partner eller giver</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="band-t">
+<span>Skarp</span><i>✦</i><span class="o">Stiftet 1919</span><i>✦</i><span>Skarpmarka</span><i>✦</i><span class="o">Skarphallen</span><i>✦</i><span>Tromsøya</span><i>✦</i><span class="o">De sorte tigrene</span><i>✦</i>
+<span>Skarp</span><i>✦</i><span class="o">Stiftet 1919</span><i>✦</i><span>Skarpmarka</span><i>✦</i><span class="o">Skarphallen</span><i>✦</i><span>Tromsøya</span><i>✦</i><span class="o">De sorte tigrene</span><i>✦</i>
+</div></div>
+
+<section class="div3">
+  <div class="wrap div3-in">
+    <div class="div3-n" aria-hidden="true">3.</div>
+    <div class="div3-t rv">
+      <p class="kicker">A-laget herrer · 2027</p>
+      <h2>Tilbake i<br><em>3. divisjon.</em></h2>
+      <p>Herrelaget rykket opp i 2026. Neste sesong møter Skarp lag fra hele Nord-Norge – og vi trenger deg på tribunen på Skarpmarka.</p>
+      <a class="btn gold" href="http://www.ifskarp.no/teams/default">Se lagene våre</a>
     </div>
   </div>
 </section>
@@ -155,6 +175,6 @@
   <p class="copy">© IF Skarp · Stiftet 1919</p>
 </footer>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
