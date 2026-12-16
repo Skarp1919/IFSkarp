@@ -23,7 +23,7 @@
   });
 
   // Reveal on scroll
-  var els=document.querySelectorAll('.tile,.card,.stats div,.mile li,.hist-txt,.join-in>*,.head,.div3-t');
+  var els=document.querySelectorAll('.tile,.card,.stats div,.mile li,.hist-txt,.join-in>*,.head,.div3-t,.lag,.lag-gh');
   els.forEach(function(e){e.classList.add('rv');});
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});
@@ -33,7 +33,7 @@
   // News: read the latest posts from the club's IdrettenOnline front page
   var box=document.getElementById('newscards');
   function esc(s){return (s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-  fetch('https://www.ifskarp.no/').then(function(r){return r.text();}).then(function(h){
+  if(box)fetch('https://www.ifskarp.no/').then(function(r){return r.text();}).then(function(h){
     var d=new DOMParser().parseFromString(h,'text/html');
     var seen={},items=[];
     d.querySelectorAll('.media').forEach(function(m){
