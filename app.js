@@ -55,6 +55,18 @@
     var vis=items.slice(0,4);box.className='cards n'+vis.length;box.innerHTML=vis.map(function(it){
       return '<a class="card" href="'+esc(it.link)+'"><div class="ph-w"><div class="ph" style="background-image:url(\''+esc(it.src)+'\')"></div></div><div class="bd"><h3>'+esc(it.title)+'</h3><p>'+esc(it.ex)+'</p><span class="rd">Les saken →</span></div></a>';
     }).join('');
+    /* hent full tittel, ingress og bilde fra selve saken */
+    vis.forEach(function(it,i){
+      fetch(it.link).then(function(r){return r.text();}).then(function(p){
+        var pd=new DOMParser().parseFromString(p,'text/html');
+        function og(k){var m=pd.querySelector('meta[property="og:'+k+'"]');return m?m.getAttribute('content'):'';}
+        var c=box.children[i];if(!c)return;
+        var t=og('title')||((pd.querySelector('h1')||{}).textContent||'').trim();
+        if(t)c.querySelector('h3').textContent=t;
+        var ds=og('description');
+        if(ds){ds=ds.replace(/\.{3}$/,'').trim();if(t&&ds.indexOf(t)===0)ds=ds.slice(t.length).trim();if(ds.length>170)ds=ds.slice(0,167).replace(/\s\S*$/,'');c.querySelector('p').textContent=ds+' …';}
+      }).catch(function(){});
+    });
   }).catch(function(){
     box.innerHTML='<p>Nyhetene kunne ikke hentes akkurat nå.</p>';
   });
