@@ -277,3 +277,5 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .lag-cta p{color:var(--mut);font-size:1.05rem;line-height:1.7;margin:0 0 24px}
 @media (max-width:980px){.lag-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.lag-grid{grid-template-columns:1fr}.lag-gh{grid-template-columns:auto 1fr}.lag-ant{display:none}.lag-nr{font-size:3.4rem}.lag-cta-in{grid-template-columns:1fr}.phero{padding:140px 0 60px}}
+.embed .phero{padding:90px 0 70px}
+.embed{background:#0b0b0b}

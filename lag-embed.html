@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Våre lag – IF Skarp</title>
+<meta name="description" content="Idrettsforeningen Skarp på Tromsøya. Fotball for barn, ungdom og voksne siden 1919. Hjemmebane Skarpmarka og Skarphallen.">
+<meta property="og:title" content="Våre lag – IF Skarp">
+<meta property="og:description" content="Fotball for alle på Tromsøya siden 1919.">
+<meta property="og:image" content="media/lag/topp.webp">
+<link rel="icon" href="media/logo-ikon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body class="sub embed">
+
+
+
+<section class="phero">
+  <img class="phero-bg" src="media/lag/topp.webp" alt="">
+  <div class="wrap phero-in">
+    <p class="kicker">Fotball i Skarp</p>
+    <h1>Våre <em>lag.</em></h1>
+    <p class="lede">Fra de minste på MIX 2020 til A-lagene. Finn laget ditt, se treningstider og ta kontakt med trenerne.</p>
+    <nav class="lag-nav" aria-label="Hopp til gruppe">
+      <a href="#senior">Senior</a><a href="#ungdom">Ungdom</a><a href="#barn">Barn</a>
+    </nav>
+  </div>
+</section>
+
+<main id="lagliste" class="lagliste"></main>
+
+<section class="lag-cta">
+  <div class="wrap lag-cta-in">
+    <div><p class="kicker">Ny i Skarp?</p><h2>Lyst å spille<br><em>i Skarp?</em></h2></div>
+    <div><p>Alle er velkomne – uansett alder og nivå. Ta kontakt, så finner vi laget som passer for deg.</p>
+    <a class="btn gold" href="https://www.ifskarp.no/next/p/10566/lyst-a-spille-i-skarp">Slik blir du med</a></div>
+  </div>
+</section>
+
+
+
+<script src="lag.js?v=1"></script>
+<script>
+document.querySelectorAll('a[href^="http"]').forEach(function(a){a.target='_top';});
+document.querySelectorAll('.lag-nav a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(a.getAttribute('href'));parent.postMessage({skarpScroll:t.getBoundingClientRect().top+scrollY},'*');});});
+function h(){parent.postMessage({skarpLagH:document.documentElement.scrollHeight},'*');}
+window.addEventListener('load',h);window.addEventListener('resize',h);new ResizeObserver(h).observe(document.body);setTimeout(h,800);
+</script>
+</body>
+</html>
