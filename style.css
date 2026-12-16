@@ -335,3 +335,7 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
   .calgrid{grid-template-columns:1fr}
   .calcard{display:none}.calcard.on{display:flex}
 }
+
+/* sterkere toppfilm (v16) */
+.hero-v{opacity:.82;filter:contrast(1.05) saturate(1.05)}
+.hero:after{background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.05) 30%,rgba(0,0,0,.2) 55%,rgba(0,0,0,.88) 100%)}
