@@ -357,3 +357,11 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .phero .lede2{margin-top:-14px;color:#bdbdbd}.phero .lede2 b{color:var(--gold2);font-weight:600}
 .pgrid.big{grid-template-columns:repeat(3,1fr);gap:22px}.pgrid.big .pk-l{padding:34px}.pgh2{margin-top:80px}.pgrid:not(.big){grid-template-columns:repeat(5,1fr)}
 @media (max-width:980px){.pgrid.big{grid-template-columns:1fr 1fr}.pgrid:not(.big){grid-template-columns:repeat(3,1fr)}}@media (max-width:700px){.pgrid:not(.big){grid-template-columns:1fr 1fr}}
+.pk-l{overflow:hidden;min-height:0}
+.pk-l img{max-height:110px;object-fit:contain}
+.pgrid.big .pk-l img{max-height:150px}
+.pgrid:not(.big) .pk-l{padding:18px}
+.pgrid:not(.big) .pk-l img{max-height:64px;max-width:85%}
+.pgrid:not(.big) .pk-b{flex-direction:column;align-items:flex-start;gap:4px;padding:12px 14px}
+.pgrid:not(.big) .pk-b b{font-size:.88rem;line-height:1.25}
+.pgrid:not(.big) .pk-b i{font-size:.74rem}
