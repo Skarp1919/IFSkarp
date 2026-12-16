@@ -388,3 +388,4 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .pband h3 em{font-style:normal;font-weight:200;color:var(--gold2)}
 .pband figcaption p:last-child{margin:0;color:#cfcfcf;max-width:380px;font-size:1rem;line-height:1.6;justify-self:end}
 @media (max-width:760px){.pband img{aspect-ratio:4/3}.pband figcaption{left:20px;right:20px;bottom:22px;grid-template-columns:1fr}.pband figcaption p:last-child{justify-self:start;margin-top:10px;font-size:.9rem}}
+.pband{border-radius:22px}.pband img{border-radius:22px}
