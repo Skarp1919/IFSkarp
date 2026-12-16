@@ -11,7 +11,7 @@
 <link rel="icon" href="media/logo-ikon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=15">
 </head>
 <body>
 
@@ -112,16 +112,30 @@
 
 <section class="act" id="aktivitet">
   <div class="wrap">
-    <div class="head"><div><p class="kicker">Aktivitet</p><h2>Dette skjer i Skarp</h2></div></div>
-    <div class="tabs" role="tablist">
-      <button role="tab" aria-selected="true" data-cal="0">Skarpmarka</button>
-      <button role="tab" aria-selected="false" data-cal="1">Klubbhuset</button>
+    <div class="head"><div><p class="kicker">Aktivitet</p><h2>Dette skjer i Skarp</h2></div>
+      <p class="act-sub">To kalendere, to steder. Banen og klubbhuset har hver sin – så du ser med én gang hva som skjer hvor.</p></div>
+    <div class="tabs act-tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-cal="0"><i class="dot g"></i>Skarpmarka</button>
+      <button role="tab" aria-selected="false" data-cal="1"><i class="dot d"></i>Klubbhuset</button>
     </div>
-    <div class="cal">
-      <iframe data-i="0" title="Kalender for Skarpmarka" loading="lazy" src="https://calendar.google.com/calendar/embed?wkst=2&ctz=Europe%2FOslo&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0&showDate=1&showNav=1&mode=AGENDA&src=c2thcnBtYXJrYUBnbWFpbC5jb20&src=ZHBvMDF0dTh2OTJqOG1maGpxYWc1NnZ1MXZjc2ptYjlAaW1wb3J0LmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23C9A24A&color=%23757575"></iframe>
-      <iframe data-i="1" hidden title="Kalender for klubbhuset" loading="lazy" src="https://calendar.google.com/calendar/embed?wkst=2&ctz=Europe%2FOslo&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0&showDate=1&showNav=1&mode=AGENDA&src=aWZza2FycEBnbWFpbC5jb20&color=%23C9A24A"></iframe>
+    <div class="calgrid">
+      <article class="calcard marka on" data-i="0">
+        <header class="calhd">
+          <span class="calnr">01</span>
+          <div><p class="caltag"><i class="dot g"></i>Bane · Kunstgress</p><h3>Skarpmarka</h3><p class="caltx">Trening, seriekamper og cuper på hjemmebanen.</p></div>
+        </header>
+        <div class="calbox"><iframe title="Kalender for Skarpmarka" loading="lazy" src="https://calendar.google.com/calendar/embed?wkst=2&ctz=Europe%2FOslo&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0&showDate=0&showNav=1&mode=AGENDA&src=c2thcnBtYXJrYUBnbWFpbC5jb20&src=ZHBvMDF0dTh2OTJqOG1maGpxYWc1NnZ1MXZjc2ptYjlAaW1wb3J0LmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23C9A24A&color=%23C9A24A"></iframe></div>
+        <footer class="calft"><span>Tennevegen 100</span><a href="https://calendar.google.com/calendar/embed?src=skarpmarka%40gmail.com&ctz=Europe%2FOslo" target="_blank" rel="noopener">Åpne hele kalenderen →</a></footer>
+      </article>
+      <article class="calcard huset" data-i="1">
+        <header class="calhd">
+          <span class="calnr">02</span>
+          <div><p class="caltag"><i class="dot d"></i>Utleie · Selskap og møter</p><h3>Klubbhuset</h3><p class="caltx">Ledige og opptatte dager i klubbhuset på Skarpmarka.</p></div>
+        </header>
+        <div class="calbox"><iframe title="Kalender for klubbhuset" loading="lazy" src="https://calendar.google.com/calendar/embed?wkst=2&ctz=Europe%2FOslo&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0&showDate=0&showNav=1&mode=AGENDA&src=aWZza2FycEBnbWFpbC5jb20&color=%23202020"></iframe></div>
+        <footer class="calft"><span>Bursdag, møte eller fest?</span><a href="https://www.ifskarp.no/next/p/97474/bookingkalender">Book klubbhuset →</a></footer>
+      </article>
     </div>
-    <p class="note">Kalenderne oppdateres automatisk med trening, kamper og utleie.</p>
   </div>
 </section>
 
@@ -176,6 +190,6 @@
 </footer>
 
 <script>if(window.top!==window.self){document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(a&&a.host!==location.host&&!a.target)a.target='_top';},true);}</script>
-<script src="app.js?v=10"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>

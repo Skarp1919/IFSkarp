@@ -18,12 +18,12 @@
   document.querySelectorAll('.tabs button').forEach(function(b){
     b.addEventListener('click',function(){
       document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b);});
-      document.querySelectorAll('.cal iframe').forEach(function(f){f.hidden=f.dataset.i!==b.dataset.cal;});
+      document.querySelectorAll('.calcard').forEach(function(f){f.classList.toggle('on',f.dataset.i===b.dataset.cal);});
     });
   });
 
   // Reveal on scroll
-  var els=document.querySelectorAll('.tile,.card,.stats div,.mile li,.hist-txt,.join-in>*,.head,.div3-t,.lag,.lag-gh');
+  var els=document.querySelectorAll('.tile,.card,.stats div,.mile li,.hist-txt,.join-in>*,.head,.div3-t,.lag,.lag-gh,.calcard');
   els.forEach(function(e){e.classList.add('rv');});
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});

@@ -301,3 +301,37 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .cards.n1 .card h3{font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1.05}
 @media (max-width:860px){.cards.n2,.cards.n3,.cards.n4{grid-template-columns:1fr}.cards[class*=n] .card:first-child{grid-row:auto}.cards.n1 .card{flex-direction:column}.cards.n1 .card .ph{min-height:240px}}
 @media (max-width:480px){.cards[class*=n] .card:not(:first-child) .ph-w{flex-basis:34%}.cards[class*=n] .card:not(:first-child) p{display:none}}
+
+/* ===== Kalendere (v15) ===== */
+.act{background:var(--paper)}
+.act .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.act-sub{margin:0;color:var(--mut);font-size:1.02rem;line-height:1.65;max-width:440px;justify-self:end}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:9px;vertical-align:1px}
+.dot.g{background:var(--gold)}.dot.d{background:#1a1a1a;box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px #1a1a1a}
+.act-tabs{display:none}
+.calgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:10px}
+.calcard{border-radius:6px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #e3ddd0;background:#fff;box-shadow:0 20px 40px -28px rgba(0,0,0,.35)}
+.calhd{display:flex;gap:20px;align-items:flex-start;padding:28px 28px 24px;position:relative}
+.calcard.marka .calhd{background:#0b0b0b;color:#fff}
+.calcard.huset .calhd{background:#fff;color:#111;border-bottom:1px solid #ece7dc}
+.calcard.marka .calhd:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--gold)}
+.calcard.huset .calhd:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:#111}
+.calnr{font-family:Archivo,Inter,sans-serif;font-weight:200;font-stretch:75%;font-size:3.6rem;line-height:.8;letter-spacing:-.04em}
+.marka .calnr{color:var(--gold)}.huset .calnr{color:#111}
+.caltag{margin:0 0 8px;font:600 .66rem Archivo,Inter,sans-serif;font-stretch:115%;letter-spacing:.2em;text-transform:uppercase}
+.marka .caltag{color:var(--gold2)}.huset .caltag{color:#7a7468}
+.calhd h3{margin:0;font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:2rem;letter-spacing:-.035em;line-height:1}
+.caltx{margin:8px 0 0;font-size:.9rem;line-height:1.5}
+.marka .caltx{color:#a9a9a9}.huset .caltx{color:#6f6a60}
+.calbox{background:#fff;flex:1}
+.calbox iframe{display:block;width:100%;height:470px;border:0}
+.calft{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 28px;border-top:1px solid #ece7dc;font-size:.85rem;color:#7a7468}
+.calft a{color:#111;font-weight:700;text-decoration:none;white-space:nowrap}
+.marka .calft a{color:#8a6d2b}
+.calft a:hover{text-decoration:underline}
+@media (max-width:900px){
+  .act .head{grid-template-columns:1fr;gap:14px}.act-sub{justify-self:start}
+  .act-tabs{display:inline-flex}
+  .calgrid{grid-template-columns:1fr}
+  .calcard{display:none}.calcard.on{display:flex}
+}
