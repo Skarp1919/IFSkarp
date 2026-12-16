@@ -354,3 +354,4 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 @media (max-width:980px){.pgrid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:700px){.pgrid{grid-template-columns:1fr 1fr;gap:12px}.pk-l{padding:16px}.pk-b{padding:12px 14px}.pk-b i{display:none}}
 .pk-l img{filter:none;opacity:1}
+.phero .lede2{margin-top:-14px;color:#bdbdbd}.phero .lede2 b{color:var(--gold2);font-weight:600}
