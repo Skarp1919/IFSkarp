@@ -64,7 +64,7 @@
         var t=og('title')||((pd.querySelector('h1')||{}).textContent||'').trim();
         if(t)c.querySelector('h3').textContent=t;
         var ds=og('description');
-        if(ds){ds=ds.replace(/\.{3}$/,'').trim();if(t&&ds.indexOf(t)===0)ds=ds.slice(t.length).trim();if(ds.length>170)ds=ds.slice(0,167).replace(/\s\S*$/,'');c.querySelector('p').textContent=ds+' …';}
+        if(ds){ds=ds.replace(/\.{3}$/,'').replace(/([!?.])(?=[A-ZÆØÅ])/g,'$1 ').trim();if(t&&ds.indexOf(t)===0)ds=ds.slice(t.length).trim();if(ds.length>170)ds=ds.slice(0,167).replace(/\s\S*$/,'');c.querySelector('p').textContent=ds+' …';}
       }).catch(function(){});
     });
   }).catch(function(){
