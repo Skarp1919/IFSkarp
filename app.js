@@ -11,7 +11,7 @@
     document.body.style.overflow=o?'hidden':'';
   });
   document.querySelectorAll('.dd>button').forEach(function(b){
-    b.addEventListener('click',function(){if(window.innerWidth<=900)b.parentNode.classList.toggle('open');});
+    b.addEventListener('click',function(){if(window.innerWidth<=1100)b.parentNode.classList.toggle('open');});
   });
 
   // Calendar tabs
