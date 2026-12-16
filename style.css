@@ -226,3 +226,4 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .band.partners:before,.band.partners:after{content:"";position:absolute;top:0;bottom:0;width:90px;z-index:2;pointer-events:none}
 .band.partners:before{left:0;background:linear-gradient(90deg,var(--paper),transparent)}
 .band.partners:after{right:0;background:linear-gradient(-90deg,var(--paper),transparent)}
+.partners .big img{max-height:72px;max-width:220px}
