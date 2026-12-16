@@ -59,3 +59,15 @@
     box.innerHTML='<p>Nyhetene kunne ikke hentes akkurat nå. <a href="https://www.ifskarp.no/next/blog">Se alle nyheter her</a>.</p>';
   });
 })();
+
+/* tellende tall */
+(function(){
+  var els=document.querySelectorAll('[data-n]'); if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return; io.unobserve(e.target);
+    var el=e.target,n=+el.dataset.n,s=n>1000?n-120:0,t0=null,d=1600;
+    function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/d,1),k=1-Math.pow(1-p,4);el.textContent=Math.round(s+(n-s)*k);if(p<1)requestAnimationFrame(f);}
+    requestAnimationFrame(f);
+  });},{threshold:.6});
+  els.forEach(function(el){io.observe(el);});
+})();
