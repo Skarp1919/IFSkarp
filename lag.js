@@ -6,7 +6,7 @@
    - trening: f.eks. "Man og ons 17:00–18:30, Skarpmarka"
    ============================================================ */
 var LAG = [
-  { gruppe: "senior", navn: "Herre A",          info: "3. divisjon", bilde: "../alag-1200.webp",  link: "https://www.ifskarp.no/next/profile/1100246118/if-skarp-herre-a" },
+  { gruppe: "senior", navn: "Herre A",          info: "3. divisjon", bilde: "../alag-1200.webp?v=2",  link: "https://www.ifskarp.no/next/profile/1100246118/if-skarp-herre-a" },
   { gruppe: "senior", navn: "Damer A",          info: "Seniorlag",    link: "https://www.ifskarp.no/next/profile/1100246076/if-skarp-damer-a" },
   { gruppe: "senior", navn: "Herre B",          info: "Seniorlag",    link: "https://www.ifskarp.no/next/profile/1100246072/if-skarp-herre-b" },
 
@@ -38,7 +38,7 @@ var GRUPPER = [
   function kort(l, i) {
     var m = l.navn.match(/^(\D+?)\s*([\d\/]+)$/);
     var tittel = m ? '<small>' + esc(m[1]) + '</small><b>' + esc(m[2]) + '</b>' : '<small>IF Skarp</small><b>' + esc(l.navn) + '</b>';
-    var img = l.bilde ? "media/lag/" + l.bilde : "media/lag/" + plass[i % plass.length];
+    var img = l.bilde ? "media/lag/" + l.bilde : "media/lag/" + plass[i % plass.length] + "?v=2";
     var kontakt = (l.kontakt || []).map(function (k) {
       return '<li><span>' + esc(k.rolle || "Kontakt") + '</span>' + esc(k.navn) +
         (k.tlf ? ' · <a href="tel:' + esc(k.tlf.replace(/\s/g, "")) + '">' + esc(k.tlf) + '</a>' : '') +
