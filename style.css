@@ -339,3 +339,17 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 /* sterkere toppfilm (v16) */
 .hero-v{opacity:.82;filter:contrast(1.05) saturate(1.05)}
 .hero:after{background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.05) 30%,rgba(0,0,0,.2) 55%,rgba(0,0,0,.88) 100%)}
+
+/* ===== Partnersiden (v17) ===== */
+.plist{background:#0b0b0b;color:#fff;padding:90px 0 110px}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pk{display:flex;flex-direction:column;background:#131313;border:1px solid var(--line);border-radius:4px;overflow:hidden;text-decoration:none;color:#fff;transition:border-color .3s,transform .3s}
+.pk:hover{border-color:rgba(201,162,74,.6);transform:translateY(-3px)}
+.pk-l{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;background:var(--paper);padding:26px}
+.pk-l img{max-width:78%;max-height:78%;width:auto;height:auto;filter:grayscale(1) contrast(1.05);opacity:.8;transition:filter .35s,opacity .35s,transform .35s}
+.pk:hover .pk-l img{filter:none;opacity:1;transform:scale(1.05)}
+.pk-b{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 18px}
+.pk-b b{font-family:Archivo,Inter,sans-serif;font-weight:700;font-size:1rem;letter-spacing:-.01em}
+.pk-b i{font-style:normal;font-size:.8rem;color:var(--gold);white-space:nowrap}
+@media (max-width:980px){.pgrid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.pgrid{grid-template-columns:1fr 1fr;gap:12px}.pk-l{padding:16px}.pk-b{padding:12px 14px}.pk-b i{display:none}}
