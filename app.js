@@ -1,0 +1,61 @@
+(function(){
+  // Header solid on scroll
+  var top=document.querySelector('.top');
+  function onScroll(){top.classList.toggle('solid',window.scrollY>40);}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Mobile menu
+  var burger=document.querySelector('.burger'),menu=document.getElementById('meny');
+  burger.addEventListener('click',function(){
+    var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);
+    document.body.style.overflow=o?'hidden':'';
+  });
+  document.querySelectorAll('.dd>button').forEach(function(b){
+    b.addEventListener('click',function(){if(window.innerWidth<=900)b.parentNode.classList.toggle('open');});
+  });
+
+  // Calendar tabs
+  document.querySelectorAll('.tabs button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b);});
+      document.querySelectorAll('.cal iframe').forEach(function(f){f.hidden=f.dataset.i!==b.dataset.cal;});
+    });
+  });
+
+  // Reveal on scroll
+  var els=document.querySelectorAll('.tile,.card,.stats div,.mile li,.hist-txt,.join-in>*,.head');
+  els.forEach(function(e){e.classList.add('rv');});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e);});
+  } else els.forEach(function(e){e.classList.add('in');});
+
+  // News: read the latest posts from the club's IdrettenOnline front page
+  var box=document.getElementById('newscards');
+  function esc(s){return (s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  fetch('https://www.ifskarp.no/').then(function(r){return r.text();}).then(function(h){
+    var d=new DOMParser().parseFromString(h,'text/html');
+    var seen={},items=[];
+    d.querySelectorAll('.media').forEach(function(m){
+      var a=m.querySelector('a[href*="blog/click"]');if(!a)return;
+      var href=a.getAttribute('href');if(seen[href])return;seen[href]=1;
+      var u=new URL(href,'https://www.ifskarp.no/');var real=u.searchParams.get('url');
+      var link=real?('https://www.ifskarp.no'+decodeURIComponent(real)):u.href;
+      var img=m.querySelector('img');var src=img?(img.getAttribute('src')||''):'';
+      if(src)src=src.replace(/width=\d+&height=\d+&mode=pad/,'width=900&height=600&mode=crop');
+      var hd=m.querySelector('h1,h2,h3,h4,h5,.media-heading');
+      var title=hd?hd.textContent.trim():'';
+      var ps=[].slice.call(m.querySelectorAll('p')).map(function(p){return p.textContent.trim();}).filter(function(t){return t&&!/^Av /.test(t)&&t!=='Les mer'&&t!==title;});
+      var ex=ps.join(' ').replace(/\s*Les mer\s*$/,'');
+      if(!title){var t=m.textContent.replace(/\s+/g,' ').trim();title=t.split(' Av ')[0];}
+      if(ex.length>170)ex=ex.slice(0,167).replace(/\s\S*$/,'')+' …';
+      items.push({link:link,src:src,title:title,ex:ex});
+    });
+    if(!items.length)throw 0;
+    box.innerHTML=items.slice(0,3).map(function(it){
+      return '<a class="card" href="'+esc(it.link)+'"><div class="ph" style="background-image:url(\''+esc(it.src)+'\')"></div><div class="bd"><h3>'+esc(it.title)+'</h3><p>'+esc(it.ex)+'</p><span class="rd">Les saken →</span></div></a>';
+    }).join('');
+  }).catch(function(){
+    box.innerHTML='<p>Nyhetene kunne ikke hentes akkurat nå. <a href="https://www.ifskarp.no/next/blog">Se alle nyheter her</a>.</p>';
+  });
+})();
