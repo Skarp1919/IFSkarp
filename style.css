@@ -152,7 +152,7 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .tile{padding:24px 22px 22px;min-height:170px;position:relative;gap:4px}
 .tile i{font-family:Archivo,Inter,sans-serif;font-style:normal;font-weight:200;font-stretch:75%;font-size:3.4rem;line-height:.9;letter-spacing:-.04em;color:var(--gold);-webkit-text-stroke:0;font-variant-numeric:tabular-nums;margin-bottom:auto;transition:color .3s,transform .3s}
 .tile b{font-family:Archivo,Inter,sans-serif;font-weight:700;font-size:1.06rem;letter-spacing:-.01em;margin-top:18px}
-.tile span{font-size:.78rem;letter-spacing:.02em;color:#7d7d7d}
+.tile span{font-size:.78rem;letter-spacing:.02em;color:#7d7d7d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tile:before{content:"";position:absolute;left:22px;right:22px;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
 .tile:after{content:"";position:absolute;top:26px;right:22px;width:9px;height:9px;border-top:1.5px solid var(--gold);border-right:1.5px solid var(--gold);opacity:0;transform:translate(-6px,6px);transition:.3s}
 .tile:hover{background:#151515}
