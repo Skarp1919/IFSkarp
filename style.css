@@ -184,8 +184,9 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .vbtn i{position:absolute;left:16px;top:14px;width:12px;height:16px;border-left:3px solid #fff;border-right:3px solid #fff;box-sizing:border-box}
 .vbtn.p i{left:17px;width:0;height:0;border:0;border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;top:14px}
 .vbtn:hover{border-color:var(--gold)}
-.hero-meta{position:absolute;z-index:3;right:28px;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:right center;display:flex;gap:22px;font:600 .66rem Archivo,Inter,sans-serif;font-stretch:115%;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.hero-meta{position:absolute;z-index:3;right:34px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;display:flex;gap:22px;font:600 .66rem Archivo,Inter,sans-serif;font-stretch:115%;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.55)}
 .hero-meta span+span:before{content:"";display:inline-block;width:18px;height:1px;background:var(--gold);vertical-align:middle;margin-right:22px}
+.hero-meta span+span:before{width:1px;height:18px;margin:0 0 22px 0;display:block;margin-left:auto;margin-right:auto}
 
 .band{background:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:26px 0;margin-top:-70px;position:relative;z-index:2}
 .quick{padding-bottom:70px}

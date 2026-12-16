@@ -23,7 +23,7 @@
   });
 
   // Reveal on scroll
-  var els=document.querySelectorAll('.tile,.card,.stats div,.mile li,.hist-txt,.join-in>*,.head');
+  var els=document.querySelectorAll('.tile,.card,.stats div,.mile li,.hist-txt,.join-in>*,.head,.div3-t');
   els.forEach(function(e){e.classList.add('rv');});
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});
