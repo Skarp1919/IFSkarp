@@ -376,3 +376,15 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .div3-foto figcaption{position:absolute;left:18px;top:18px;font:600 .64rem Archivo,Inter,sans-serif;font-stretch:115%;letter-spacing:.22em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);padding:8px 12px;border-radius:999px}
 .div3-foto .div3-n{position:absolute;right:-48px;bottom:-70px;font-size:clamp(9rem,17vw,16rem);-webkit-text-stroke:2px var(--gold);text-shadow:none;pointer-events:none;filter:drop-shadow(0 10px 30px rgba(0,0,0,.8))}
 @media (max-width:900px){.div3-in{grid-template-columns:1fr;gap:80px}.div3-foto .div3-n{right:-6px;bottom:-56px;font-size:9rem}.div3-foto:before{inset:-10px 10px 10px -10px}}
+
+/* partnerside: lagbilde-bånd */
+.pband{position:relative;margin:90px 0 0;border-radius:4px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.9)}
+.pband img{display:block;width:100%;height:auto;aspect-ratio:1984/1100;object-fit:cover;object-position:center 30%;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.pband:hover img{transform:scale(1.02)}
+.pband:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.55) 28%,transparent 55%)}
+.pband figcaption{position:absolute;left:44px;right:44px;bottom:38px;z-index:2;color:#fff;display:grid;grid-template-columns:auto 1fr;column-gap:40px;align-items:end}
+.pband .kicker{grid-column:1/-1;margin-bottom:10px}
+.pband h3{margin:0;font-family:Archivo,Inter,sans-serif;font-weight:850;font-size:clamp(2rem,4.4vw,3.8rem);letter-spacing:-.045em;line-height:.92}
+.pband h3 em{font-style:normal;font-weight:200;color:var(--gold2)}
+.pband figcaption p:last-child{margin:0;color:#cfcfcf;max-width:380px;font-size:1rem;line-height:1.6;justify-self:end}
+@media (max-width:760px){.pband img{aspect-ratio:4/3}.pband figcaption{left:20px;right:20px;bottom:22px;grid-template-columns:1fr}.pband figcaption p:last-child{justify-self:start;margin-top:10px;font-size:.9rem}}
