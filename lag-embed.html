@@ -41,7 +41,7 @@
 
 
 
-<script src="lag.js?v=1"></script>
+<script src="lag.js?v=2"></script>
 <script>
 document.querySelectorAll('a[href^="http"]').forEach(function(a){a.target='_top';});
 document.querySelectorAll('.lag-nav a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(a.getAttribute('href'));parent.postMessage({skarpScroll:t.getBoundingClientRect().top+scrollY},'*');});});
