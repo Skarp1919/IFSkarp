@@ -17,7 +17,7 @@ h2{font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.1}
 .brand b{display:block;white-space:nowrap;font-size:1.05rem;letter-spacing:.04em}
 .brand small{display:block;white-space:nowrap;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
 .menu{display:flex;align-items:center;gap:4px}
-.menu>a,.dd>button{background:none;border:0;color:#fff;font:500 .92rem Inter,sans-serif;padding:10px 14px;border-radius:8px;cursor:pointer;text-decoration:none}
+.menu>a,.dd>button{white-space:nowrap;background:none;border:0;color:#fff;font:500 .92rem Inter,sans-serif;padding:10px 14px;border-radius:8px;cursor:pointer;text-decoration:none}
 .menu>a:hover,.dd>button:hover,.dd:focus-within>button{background:rgba(255,255,255,.08)}
 .dd{position:relative}
 .dd>button:after{content:"";display:inline-block;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px}
@@ -121,7 +121,7 @@ section{scroll-margin-top:70px}
 
 /* responsive */
 @media (max-width:1060px){.tiles{grid-template-columns:repeat(3,1fr)}.cards{grid-template-columns:1fr 1fr}.cards .card:first-child{grid-column:1/-1}}
-@media (max-width:900px){
+@media (max-width:1100px){
  .burger{display:block}
  .menu{position:fixed;inset:0;top:0;background:rgba(8,8,8,.98);flex-direction:column;align-items:stretch;justify-content:flex-start;padding:90px 24px 30px;gap:2px;overflow:auto;transform:translateX(100%);transition:transform .35s}
  .menu.open{transform:none}
