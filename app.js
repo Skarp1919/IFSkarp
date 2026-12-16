@@ -52,7 +52,7 @@
       items.push({link:link,src:src,title:title,ex:ex});
     });
     if(!items.length)throw 0;
-    box.innerHTML=items.slice(0,3).map(function(it){
+    var vis=items.slice(0,4);box.className='cards n'+vis.length;box.innerHTML=vis.map(function(it){
       return '<a class="card" href="'+esc(it.link)+'"><div class="ph-w"><div class="ph" style="background-image:url(\''+esc(it.src)+'\')"></div></div><div class="bd"><h3>'+esc(it.title)+'</h3><p>'+esc(it.ex)+'</p><span class="rd">Les saken →</span></div></a>';
     }).join('');
   }).catch(function(){
