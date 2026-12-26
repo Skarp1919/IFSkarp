@@ -494,3 +494,13 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .tl-wide img{display:block;width:100%;filter:grayscale(1)}
 .tl-wide figcaption{padding:10px 2px;color:#8a8a8a;font-size:.8rem}
 @media (max-width:700px){.tl-l:before{left:6px}.tl-i{grid-template-columns:1fr;padding-left:28px}.tl-i:before{left:0}.tl-y{text-align:left;padding:0 0 8px;font-size:1.3rem}}
+
+/* Ildsjeler (v37) */
+.ilds{background:#0b0b0b;color:#fff;padding:20px 0 100px}
+.ild-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ild{background:#131313;border:1px solid var(--line);border-radius:14px;padding:22px}
+.ild-i{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);font:600 .9rem Archivo,Inter,sans-serif;letter-spacing:.06em;margin-bottom:14px}
+.ild h3{margin:0 0 6px;font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
+.ild p{margin:0;color:#a9a9a9;font-size:.9rem;line-height:1.55}
+.ild-note{margin:26px 0 0;color:#8a8a8a;font-size:.9rem}.ild-note a{color:var(--gold2)}
+@media (max-width:980px){.ild-grid{grid-template-columns:1fr 1fr}}@media (max-width:560px){.ild-grid{grid-template-columns:1fr}}
