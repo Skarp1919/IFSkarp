@@ -511,3 +511,4 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .ild-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;display:block;filter:contrast(1.04)}
 .ild-foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;font-size:.68rem;color:#cfcfcf;letter-spacing:.02em;background:linear-gradient(transparent,rgba(0,0,0,.75))}
 @media(max-width:900px){.ild-f{grid-row:auto}.ild-foto{aspect-ratio:1/1}}
+.ild-f{grid-row:auto}.ild-grid{align-items:start}
