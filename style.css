@@ -475,3 +475,22 @@ h2{font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1}
 .pband-w .pband{margin-top:0}
 @media (max-width:900px){.sh2-grid{grid-template-columns:1fr}.sh2-why-in{grid-template-columns:1fr;gap:20px}.sh2-why{padding:80px 0}}
 .sh2-k figure{aspect-ratio:4/3.4}
+
+/* Kampen for hallen – tidslinje (v36) */
+.tl{background:#0b0b0b;color:#fff;padding:40px 0 100px}
+.tl-l{list-style:none;margin:0;padding:0;position:relative}
+.tl-l:before{content:"";position:absolute;left:150px;top:6px;bottom:6px;width:1px;background:linear-gradient(180deg,var(--gold),rgba(201,162,74,.15))}
+.tl-i{display:grid;grid-template-columns:150px 1fr;gap:0 44px;padding:0 0 46px;position:relative}
+.tl-i:before{content:"";position:absolute;left:144px;top:4px;width:13px;height:7px;background:var(--tri) center/contain no-repeat}
+.tl-y{font-family:Archivo,Inter,sans-serif;font-weight:200;font-stretch:80%;font-size:1.5rem;letter-spacing:-.02em;color:var(--gold2);line-height:1;padding-right:24px;text-align:right}
+.tl-c h3{margin:0 0 8px;font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:1.45rem;letter-spacing:-.03em}
+.tl-c p{margin:0;color:#bdbdbd;line-height:1.7;max-width:720px}
+.tl-c small{display:block;margin-top:8px;font-size:.72rem;letter-spacing:.06em;color:#7d7d7d;text-transform:uppercase}
+.tl-img{display:inline-block;margin-top:16px;max-width:420px;text-decoration:none;color:#999;font-size:.74rem}
+.tl-img img{display:block;width:100%;border-radius:10px;filter:grayscale(1) contrast(1.05);box-shadow:0 20px 40px -20px rgba(0,0,0,.9);transition:transform .4s}
+.tl-img:hover img{transform:scale(1.02)}
+.tl-img span{display:block;margin-top:6px}
+.tl-wide{margin:20px 0 0;border-radius:14px;overflow:hidden}
+.tl-wide img{display:block;width:100%;filter:grayscale(1)}
+.tl-wide figcaption{padding:10px 2px;color:#8a8a8a;font-size:.8rem}
+@media (max-width:700px){.tl-l:before{left:6px}.tl-i{grid-template-columns:1fr;padding-left:28px}.tl-i:before{left:0}.tl-y{text-align:left;padding:0 0 8px;font-size:1.3rem}}
